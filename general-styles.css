@@ -43,7 +43,7 @@ body{
     font-family: var(--poppins-font);
 }
 
-input,button{
+input,button,label{
     display: block;
 }
 
